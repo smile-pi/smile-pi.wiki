@@ -53,7 +53,8 @@ From the command line prompt type:
 
 ```
 sh ~/smile-pi/setup_scripts/basic_setup.sh
-sh setup_scripts/couchdb_setup.sh
+sh ~/smile-pi/setup_scripts/couchdb_setup.sh
+sh ~/smile-pi/setup_scripts/update_smile.sh
 ```
 
 A lot of text will scroll by, and when it finishes, SMILE will be installed on your SMILE-pi!
